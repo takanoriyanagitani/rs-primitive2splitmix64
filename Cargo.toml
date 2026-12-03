@@ -3,7 +3,14 @@ name = "rs-primitive2splitmix64"
 version = "0.1.0"
 edition = "2024"
 
+description = "Computes splitmix64 for primitive inputs."
+license = "Apache-2.0"
+repository = "https://github.com/takanoriyanagitani/rs-primitive2splitmix64"
+documentation = "https://docs.rs/rs-primitive2splitmix64/latest"
+keywords = ["hash", "splitmix64", "primitive", "wasi"]
+
 exclude = [
+  "primitive2splitmix64.wasm",
 ]
 
 [lints.rust]
