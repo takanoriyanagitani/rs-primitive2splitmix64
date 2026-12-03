@@ -1,0 +1,1 @@
+target/wasm32-wasip1/release-wasi/examples/primitive2splitmix64.wasm
